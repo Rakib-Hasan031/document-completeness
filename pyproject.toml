@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doccompleteness"
+version = "0.1.0"
+description = "Peer-augmented, evidence-calibrated document completeness: detect missing information in low-resource domains"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Md Rakibul Hasan"}]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+doccompleteness = "doccompleteness.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
