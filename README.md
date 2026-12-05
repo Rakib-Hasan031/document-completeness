@@ -1,4 +1,4 @@
-# document-completeness
+# A Trustworthy Assistant of document-completeness
 
 **Peer-augmented, evidence-calibrated document completeness — detect missing information in low-resource domains.**
 
